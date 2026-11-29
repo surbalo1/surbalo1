@@ -136,12 +136,12 @@ Most cloud architects start at the cloud. I started at the sensor, so when a cus
 ## Latest activity
 
 <!--START_SECTION:activity-->
-1. 🔀 Merged PR [#12](https://github.com/surbalo1/personal-website/pull/12) in [surbalo1/personal-website](https://github.com/surbalo1/personal-website)
-2. 🔀 Opened PR [#12](https://github.com/surbalo1/personal-website/pull/12) in [surbalo1/personal-website](https://github.com/surbalo1/personal-website)
-3. 🔀 Merged PR [#11](https://github.com/surbalo1/personal-website/pull/11) in [surbalo1/personal-website](https://github.com/surbalo1/personal-website)
-4. 🔀 Merged PR [#5](https://github.com/surbalo1/video-stats-pipeline/pull/5) in [surbalo1/video-stats-pipeline](https://github.com/surbalo1/video-stats-pipeline)
-5. 🔀 Opened PR [#11](https://github.com/surbalo1/personal-website/pull/11) in [surbalo1/personal-website](https://github.com/surbalo1/personal-website)
-6. 🔀 Opened PR [#5](https://github.com/surbalo1/video-stats-pipeline/pull/5) in [surbalo1/video-stats-pipeline](https://github.com/surbalo1/video-stats-pipeline)
+1. 🔨 Pushed 1 commit to [surbalo1/video-stats-pipeline](https://github.com/surbalo1/video-stats-pipeline)
+2. 🔀 Merged PR [#12](https://github.com/surbalo1/personal-website/pull/12) in [surbalo1/personal-website](https://github.com/surbalo1/personal-website)
+3. 🔀 Opened PR [#12](https://github.com/surbalo1/personal-website/pull/12) in [surbalo1/personal-website](https://github.com/surbalo1/personal-website)
+4. 🔀 Merged PR [#11](https://github.com/surbalo1/personal-website/pull/11) in [surbalo1/personal-website](https://github.com/surbalo1/personal-website)
+5. 🔀 Merged PR [#5](https://github.com/surbalo1/video-stats-pipeline/pull/5) in [surbalo1/video-stats-pipeline](https://github.com/surbalo1/video-stats-pipeline)
+6. 🔀 Opened PR [#11](https://github.com/surbalo1/personal-website/pull/11) in [surbalo1/personal-website](https://github.com/surbalo1/personal-website)
 <!--END_SECTION:activity-->
 
 ## GitHub activity
