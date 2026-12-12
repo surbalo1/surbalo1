@@ -136,12 +136,12 @@ Most cloud architects start at the cloud. I started at the sensor, so when a cus
 ## Latest activity
 
 <!--START_SECTION:activity-->
-1. 🔀 Merged PR [#3](https://github.com/surbalo1/surbalo1.github.io/pull/3) in [surbalo1/surbalo1.github.io](https://github.com/surbalo1/surbalo1.github.io)
-2. 🔀 Opened PR [#3](https://github.com/surbalo1/surbalo1.github.io/pull/3) in [surbalo1/surbalo1.github.io](https://github.com/surbalo1/surbalo1.github.io)
-3. 🔀 Merged PR [#2](https://github.com/surbalo1/surbalo1.github.io/pull/2) in [surbalo1/surbalo1.github.io](https://github.com/surbalo1/surbalo1.github.io)
-4. 🔀 Opened PR [#2](https://github.com/surbalo1/surbalo1.github.io/pull/2) in [surbalo1/surbalo1.github.io](https://github.com/surbalo1/surbalo1.github.io)
-5. 🔨 Pushed 1 commit to [surbalo1/video-stats-pipeline](https://github.com/surbalo1/video-stats-pipeline)
-6. 🔀 Merged PR [#12](https://github.com/surbalo1/personal-website/pull/12) in [surbalo1/personal-website](https://github.com/surbalo1/personal-website)
+1. ⭐ Starred [sooryathejas/METATRON](https://github.com/sooryathejas/METATRON)
+2. 🔀 Merged PR [#3](https://github.com/surbalo1/surbalo1.github.io/pull/3) in [surbalo1/surbalo1.github.io](https://github.com/surbalo1/surbalo1.github.io)
+3. 🔀 Opened PR [#3](https://github.com/surbalo1/surbalo1.github.io/pull/3) in [surbalo1/surbalo1.github.io](https://github.com/surbalo1/surbalo1.github.io)
+4. 🔀 Merged PR [#2](https://github.com/surbalo1/surbalo1.github.io/pull/2) in [surbalo1/surbalo1.github.io](https://github.com/surbalo1/surbalo1.github.io)
+5. 🔀 Opened PR [#2](https://github.com/surbalo1/surbalo1.github.io/pull/2) in [surbalo1/surbalo1.github.io](https://github.com/surbalo1/surbalo1.github.io)
+6. 🔨 Pushed 1 commit to [surbalo1/video-stats-pipeline](https://github.com/surbalo1/video-stats-pipeline)
 <!--END_SECTION:activity-->
 
 ## GitHub activity
