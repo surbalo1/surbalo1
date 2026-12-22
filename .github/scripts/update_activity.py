@@ -7,6 +7,7 @@ import urllib.request
 USER = os.environ.get("GH_USER", "surbalo1")
 TOKEN = os.environ.get("GITHUB_TOKEN", "")
 MAX_ITEMS = 6
+SKIP_REPOS = {f"{USER}/{USER}.github.io"}
 
 
 def fetch_events():
@@ -52,6 +53,8 @@ def describe(event):
 def main():
     lines, seen = [], set()
     for event in fetch_events():
+        if event["repo"]["name"] in SKIP_REPOS:
+            continue
         text = describe(event)
         if text and text not in seen:
             seen.add(text)

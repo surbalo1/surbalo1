@@ -136,11 +136,11 @@ Most cloud architects start at the cloud. I started at the sensor, so when a cus
 ## Latest activity
 
 <!--START_SECTION:activity-->
-1. ⭐ Starred [sooryathejas/METATRON](https://github.com/sooryathejas/METATRON)
-2. 🔀 Merged PR [#3](https://github.com/surbalo1/surbalo1.github.io/pull/3) in [surbalo1/surbalo1.github.io](https://github.com/surbalo1/surbalo1.github.io)
-3. 🔀 Opened PR [#3](https://github.com/surbalo1/surbalo1.github.io/pull/3) in [surbalo1/surbalo1.github.io](https://github.com/surbalo1/surbalo1.github.io)
-4. 🔀 Merged PR [#2](https://github.com/surbalo1/surbalo1.github.io/pull/2) in [surbalo1/surbalo1.github.io](https://github.com/surbalo1/surbalo1.github.io)
-5. 🔀 Opened PR [#2](https://github.com/surbalo1/surbalo1.github.io/pull/2) in [surbalo1/surbalo1.github.io](https://github.com/surbalo1/surbalo1.github.io)
+1. 🔀 Merged PR [#2](https://github.com/surbalo1/surbalo1/pull/2) in [surbalo1/surbalo1](https://github.com/surbalo1/surbalo1)
+2. 🔀 Opened PR [#2](https://github.com/surbalo1/surbalo1/pull/2) in [surbalo1/surbalo1](https://github.com/surbalo1/surbalo1)
+3. 🔀 Merged PR [#7](https://github.com/surbalo1/Pharmacy-AI-automation-system/pull/7) in [surbalo1/Pharmacy-AI-automation-system](https://github.com/surbalo1/Pharmacy-AI-automation-system)
+4. 🔀 Opened PR [#7](https://github.com/surbalo1/Pharmacy-AI-automation-system/pull/7) in [surbalo1/Pharmacy-AI-automation-system](https://github.com/surbalo1/Pharmacy-AI-automation-system)
+5. ⭐ Starred [sooryathejas/METATRON](https://github.com/sooryathejas/METATRON)
 6. 🔀 Merged PR [#12](https://github.com/surbalo1/personal-website/pull/12) in [surbalo1/personal-website](https://github.com/surbalo1/personal-website)
 <!--END_SECTION:activity-->
 
@@ -149,10 +149,6 @@ Most cloud architects start at the cloud. I started at the sensor, so when a cus
 <div align="center">
 
 <img src="https://streak-stats.demolab.com?user=surbalo1&theme=tokyonight&hide_border=true" alt="GitHub contribution streak"/>
-
-<br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=surbalo1&theme=tokyo-night&bg_color=0D1117&color=00D9FF&line=00D9FF&point=FFFFFF&area=true&hide_border=true" alt="GitHub activity graph"/>
 
 <br/>
 
