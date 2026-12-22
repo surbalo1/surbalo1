@@ -136,12 +136,12 @@ Most cloud architects start at the cloud. I started at the sensor, so when a cus
 ## Latest activity
 
 <!--START_SECTION:activity-->
-1. 🔀 Merged PR [#2](https://github.com/surbalo1/surbalo1/pull/2) in [surbalo1/surbalo1](https://github.com/surbalo1/surbalo1)
-2. 🔀 Opened PR [#2](https://github.com/surbalo1/surbalo1/pull/2) in [surbalo1/surbalo1](https://github.com/surbalo1/surbalo1)
-3. 🔀 Merged PR [#7](https://github.com/surbalo1/Pharmacy-AI-automation-system/pull/7) in [surbalo1/Pharmacy-AI-automation-system](https://github.com/surbalo1/Pharmacy-AI-automation-system)
-4. 🔀 Opened PR [#7](https://github.com/surbalo1/Pharmacy-AI-automation-system/pull/7) in [surbalo1/Pharmacy-AI-automation-system](https://github.com/surbalo1/Pharmacy-AI-automation-system)
-5. ⭐ Starred [sooryathejas/METATRON](https://github.com/sooryathejas/METATRON)
-6. 🔀 Merged PR [#12](https://github.com/surbalo1/personal-website/pull/12) in [surbalo1/personal-website](https://github.com/surbalo1/personal-website)
+1. 🔨 Pushed 1 commit to [surbalo1/multi-personality-chatbot](https://github.com/surbalo1/multi-personality-chatbot)
+2. 🔨 Pushed 1 commit to [surbalo1/sensor-dashboard](https://github.com/surbalo1/sensor-dashboard)
+3. 🔨 Pushed 1 commit to [surbalo1/surbalo1](https://github.com/surbalo1/surbalo1)
+4. 🔀 Merged PR [#3](https://github.com/surbalo1/surbalo1/pull/3) in [surbalo1/surbalo1](https://github.com/surbalo1/surbalo1)
+5. 🔀 Merged PR [#1](https://github.com/surbalo1/rsl10-blinky-rtt-debug/pull/1) in [surbalo1/rsl10-blinky-rtt-debug](https://github.com/surbalo1/rsl10-blinky-rtt-debug)
+6. 🔀 Merged PR [#1](https://github.com/surbalo1/msp430-arduino-uart-bridge/pull/1) in [surbalo1/msp430-arduino-uart-bridge](https://github.com/surbalo1/msp430-arduino-uart-bridge)
 <!--END_SECTION:activity-->
 
 ## GitHub activity
